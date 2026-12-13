@@ -28,3 +28,9 @@ generated: { by: claude-code/web, at: 2026-12-13T15:45:00Z }
 - **Producido:** Ricardo eligió Next.js. Se integró la marca v1 (PR 3) y se migró `web/` de Astro a Next.js 16 App Router con el mismo diseño, contenido y estados del formulario. Metadata, sitemap y robots nativos; cabeceras de seguridad básicas en `next.config.ts`.
 - **Verificado:** `next build` OK (9 rutas estáticas), TypeScript sin errores, capturas desktop y móvil, validación en línea y estado "abren pronto" del formulario, consola sin errores.
 - **Riesgos residuales:** los de la entrada anterior (P-008, legal, correo real).
+
+## 2026-12-13 — DU-04, DU-05, DU-08, DU-09 (código)
+
+- **Producido:** acceso de miembros con Supabase (elegido por Ricardo): registro por enlace mágico desde Únete, entrar con enlace o Google, callback PKCE, `proxy.ts` que protege `/miembros`, área de miembros (perfil, eventos con inscripción, recursos, enlace a la comunidad) y migración SQL con RLS. Formulario de aliados guarda en `partner_leads` (solo inserción). Spec SDD en `planning/specs/acceso-miembros/`.
+- **Verificado:** build OK; sin Supabase el sitio funciona, `/miembros` redirige a `/entrar`, el callback rechaza `next=//evil.com`, formularios muestran "abren pronto".
+- **No verificado:** flujo real de login, RLS y trigger (falta el proyecto Supabase: conector expirado).

@@ -3,6 +3,7 @@ import { PageHero } from '@/components/PageHero';
 import { Section } from '@/components/Section';
 import { LeadForm, type Field } from '@/components/LeadForm';
 import { partners } from '@/content/site';
+import { partnerAction } from '@/app/actions/forms';
 
 export const metadata: Metadata = { title: 'Para empresas', description: partners.lead, alternates: { canonical: '/aliados' } };
 
@@ -29,7 +30,7 @@ export default function Aliados() {
         </ul>
       </Section>
       <Section title="Conversemos" lead="Cuéntanos qué tienes en mente y te respondemos en pocos días.">
-        <div className="max-w-2xl"><LeadForm kind="aliados" fields={fields} submitLabel="Enviar" /></div>
+        <div className="max-w-2xl"><LeadForm kind="aliados" fields={fields} submitLabel="Enviar" action={partnerAction} successText="¡Gracias! Te responderemos en pocos días." /></div>
       </Section>
     </>
   );

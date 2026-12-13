@@ -129,7 +129,7 @@ export const join = {
   title: 'Empieza hoy. Es gratis.',
   lead: 'Déjanos tus datos y te invitamos a la comunidad, a la próxima cohorte y a los próximos eventos.',
   interests: ['Aprender IA desde cero', 'Construir proyectos reales', 'Crear un negocio con IA', 'Ser mentor', 'Otro'],
-  success: '¡Listo! Te escribiremos pronto con los siguientes pasos.',
+  success: '¡Listo! Revisa tu correo: te enviamos un enlace para entrar a tu área de miembro.',
   closed: 'Las inscripciones abren muy pronto. Mientras tanto, escríbenos y te avisamos primero.',
 };
 

@@ -45,6 +45,7 @@ export function Header() {
           </ul>
         </nav>
         <div className="flex items-center gap-2">
+          <Link href="/entrar" className="hidden rounded-full px-3.5 py-2 text-[0.9375rem] text-muted transition-colors duration-150 hover:text-text sm:inline-flex">Entrar</Link>
           <Link href="/unete" className="btn btn-primary !min-h-10 !px-4 text-[0.9375rem]">Únete</Link>
           <details ref={menu} className="relative md:hidden">
             <summary className="btn btn-ghost !min-h-10 !px-3 list-none [&::-webkit-details-marker]:hidden" aria-label="Abrir menú">
@@ -54,7 +55,7 @@ export function Header() {
             </summary>
             <nav aria-label="Móvil" className="menu-panel card material-bar absolute right-0 mt-2 w-56 p-2 shadow-2xl">
               <ul>
-                {nav.map((item) => (
+                {[...nav, { href: '/entrar', label: 'Entrar' }].map((item) => (
                   <li key={item.href}>
                     <Link href={item.href} className="block rounded-xl px-3 py-2.5 text-text hover:bg-white/5">{item.label}</Link>
                   </li>

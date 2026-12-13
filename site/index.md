@@ -270,3 +270,6 @@ okf_version: "0.2"
 * [Requisitos — Reborn Community Website](/planning/requirements.md) - Requisitos funcionales y no funcionales v1, marcados como explícito, implícito o supuesto.
 * [Riesgos — Reborn Community Website](/planning/risks.md) - Riesgos del proyecto con impacto y mitigación.
 * [Alcance — Reborn Community Website](/planning/scope.md) - Qué entra, qué queda fuera y qué es futuro en la v1 del sitio.
+* [Acceso de miembros — diseño](/planning/specs/acceso-miembros/design.md) - Arquitectura del login y área de miembros con Supabase en Next.js 16, modelo de datos y RLS.
+* [Acceso de miembros — requisitos (SDD)](/planning/specs/acceso-miembros/requirements.md) - Requisitos EARS del registro, login y área de miembros de Reborn; módulo SDD con revisión humana.
+* [Acceso de miembros — tareas](/planning/specs/acceso-miembros/tasks.md) - Tareas del módulo de acceso con su requisito y estado.

@@ -1,3 +1,4 @@
 {"actor": "claude-opus-5-5", "input_tokens": 14769, "note": "estimado: caracteres/4 de lo producido", "output_tokens": 4923, "phase": "build", "source": "estimate", "tool": "claude-code", "ts": "2026-12-13T15:26:45Z", "unit": "FU-02"}
 {"actor": "claude-opus-5-5", "input_tokens": 18408, "note": "estimado: caracteres/4 de lo producido", "output_tokens": 6136, "phase": "build", "source": "estimate", "tool": "claude-code", "ts": "2026-12-13T15:26:45Z", "unit": "DU-01"}
 {"actor": "claude-opus-5-5", "input_tokens": 19557, "note": "estimado: caracteres/4 de lo producido", "output_tokens": 6519, "phase": "build", "source": "estimate", "tool": "claude-code", "ts": "2026-12-13T15:38:30Z", "unit": "FU-02"}
+{"actor": "claude-opus-5-5", "input_tokens": 20100, "note": "estimado: caracteres/4 de lo producido", "output_tokens": 6700, "phase": "build", "source": "estimate", "tool": "claude-code", "ts": "2026-12-13T15:46:44Z", "unit": "DU-08"}

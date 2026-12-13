@@ -2,18 +2,19 @@
 
 /**
  * Formulario de captación (inscripción o contacto de aliados).
- * Envío: POST JSON a NEXT_PUBLIC_FORMS_ENDPOINT. Sin endpoint, lo dice con honestidad y ofrece
- * el correo: nunca finge éxito. Almacenamiento: pendiente P-008 (SDD, datos personales).
+ * Envío: server action recibida por props (Supabase). Sin Supabase configurado, lo dice con
+ * honestidad y ofrece el correo: nunca finge éxito.
  */
 import Link from 'next/link';
 import { useId, useRef, useState } from 'react';
 import { join, site } from '@/content/site';
+import type { FormResult } from '@/app/actions/forms';
 
 export type Field = {
   name: string; label: string; type?: 'text' | 'email'; required?: boolean;
   autoComplete?: string; options?: string[]; textarea?: boolean;
 };
-type Status = { tone: 'ok' | 'info' | 'error'; key: 'success' | 'closed' | 'error' } | null;
+type Status = { tone: 'ok' | 'info' | 'error'; key: 'success' | 'closed' | 'error' | 'invalid' } | null;
 type Control = HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -28,13 +29,16 @@ function validate(el: Control): string {
   return '';
 }
 
-export function LeadForm({ kind, fields, submitLabel }: { kind: 'unete' | 'aliados'; fields: Field[]; submitLabel: string }) {
+export function LeadForm({ kind, fields, submitLabel, action, successText = join.success, consent = true, hidden }: {
+  kind: string; fields: Field[]; submitLabel: string;
+  action: (data: Record<string, string>) => Promise<FormResult>;
+  successText?: string; consent?: boolean; hidden?: Record<string, string>;
+}) {
   const uid = useId();
   const form = useRef<HTMLFormElement>(null);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState<Status>(null);
   const [busy, setBusy] = useState(false);
-  const endpoint = process.env.NEXT_PUBLIC_FORMS_ENDPOINT ?? '';
 
   const check = (el: Control) => {
     const msg = validate(el);
@@ -53,16 +57,15 @@ export function LeadForm({ kind, fields, submitLabel }: { kind: 'unete' | 'aliad
     const first = ok.indexOf(false);
     if (first !== -1) { controls[first].focus(); return; }
 
-    const data = Object.fromEntries(new FormData(el).entries());
+    const data = Object.fromEntries(Array.from(new FormData(el).entries()).map(([k, v]) => [k, String(v)]));
     if (data.empresa_web) { setStatus({ tone: 'ok', key: 'success' }); el.reset(); return; } // bot
     delete data.empresa_web;
-    if (!endpoint) { setStatus({ tone: 'info', key: 'closed' }); return; }
 
     setBusy(true);
     try {
-      const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ kind, ...data }) });
-      if (!res.ok) throw new Error(String(res.status));
-      setStatus({ tone: 'ok', key: 'success' }); el.reset(); setErrors({});
+      const res = await action({ ...hidden, ...data });
+      if (res.ok) { setStatus({ tone: 'ok', key: 'success' }); el.reset(); setErrors({}); }
+      else setStatus({ tone: res.code === 'closed' ? 'info' : 'error', key: res.code });
     } catch {
       setStatus({ tone: 'error', key: 'error' });
     } finally {
@@ -74,7 +77,7 @@ export function LeadForm({ kind, fields, submitLabel }: { kind: 'unete' | 'aliad
   const errId = (name: string) => `${uid}-${name}-err`;
 
   return (
-    <form ref={form} onSubmit={onSubmit} noValidate className="card space-y-5 p-6 md:p-8">
+    <form ref={form} onSubmit={onSubmit} noValidate data-kind={kind} className="card space-y-5 p-6 md:p-8">
       {fields.map((f) => {
         const common = {
           id: id(f.name), name: f.name, required: f.required, className: 'field', 'data-validate': '',
@@ -104,7 +107,7 @@ export function LeadForm({ kind, fields, submitLabel }: { kind: 'unete' | 'aliad
         <label>No completes este campo<input type="text" name="empresa_web" tabIndex={-1} autoComplete="off" /></label>
       </div>
 
-      <div>
+      {consent && <div>
         <label className="flex items-start gap-3 text-sm text-muted">
           <input type="checkbox" name="consent" required data-validate="" onChange={onInput}
                  aria-invalid={errors.consent ? true : undefined} aria-describedby={errId('consent')}
@@ -115,7 +118,7 @@ export function LeadForm({ kind, fields, submitLabel }: { kind: 'unete' | 'aliad
           </span>
         </label>
         <p id={errId('consent')} className="mt-1.5 min-h-5 text-sm text-danger" aria-live="polite">{errors.consent}</p>
-      </div>
+      </div>}
 
       <button type="submit" className="btn btn-primary w-full sm:w-auto" disabled={busy} aria-busy={busy || undefined}>
         <span className="btn-label">{submitLabel}</span>
@@ -124,7 +127,8 @@ export function LeadForm({ kind, fields, submitLabel }: { kind: 'unete' | 'aliad
       <div role="status" aria-live="polite">
         {status && (
           <p className="form-status text-[0.975rem]" data-tone={status.tone}>
-            {status.key === 'success' && join.success}
+            {status.key === 'success' && successText}
+            {status.key === 'invalid' && 'Revisa los datos del formulario e inténtalo de nuevo.'}
             {status.key === 'error' && 'No pudimos enviar tus datos. Revisa tu conexión e inténtalo de nuevo.'}
             {status.key === 'closed' && (
               <>{join.closed} <a href={`mailto:${site.contactEmail}`} className="underline">{site.contactEmail}</a></>

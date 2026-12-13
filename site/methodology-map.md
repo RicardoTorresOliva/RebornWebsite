@@ -16,6 +16,7 @@ Ceremonia: **mvp** · modo del proyecto: **SDD** (lo fija el módulo `inscripcio
 | sitio | IDD | Contenido público sin pagos ni datos personales; el disparador `payments` fue un falso positivo de la regla por palabra clave ("páginas"). | por milestone | — |
 | marca | IDD | Incertidumbre media o alta y riesgo bajo o medio: Minimum Viable Spec, el agente decide el cómo. | por milestone | — |
 | inscripcion | SDD | escalamiento: personal-data | human | personal-data |
+| acceso-miembros | SDD | Auth + datos personales (Ley 29733): spec en planning/specs/acceso-miembros/ | human | auth, personal-data |
 | contacto-aliados | IDD | Incertidumbre media o alta y riesgo bajo o medio: Minimum Viable Spec, el agente decide el cómo. | por milestone | — |
 
 ## Dimensiones
