@@ -15,3 +15,10 @@ generated: { by: claude-code/web, at: 2026-12-13T15:45:00Z }
 - **Diseño:** skills de Emil Kowalski vendorizadas en `vendor/kowalski-skills/` (pedido de Ricardo). Aplicadas: fuente del sistema, tracking/leading por tamaño, barra translúcida con scroll-edge, press scale 0.97 en 100–160 ms, hover solo con puntero fino, entrada del hero coreografiada (lead/support/deco, delays no uniformes), reduced motion/transparency/contrast.
 - **Verificado:** `astro check` 0 errores; build OK; capturas desktop y móvil; formulario muestra errores en línea y estado "inscripciones abren pronto" sin endpoint; consola sin errores.
 - **Riesgos residuales:** formularios sin almacenamiento (P-008); política de privacidad sin revisión legal; correo de contacto placeholder; colores provisionales hasta FU-03.
+
+## 2026-12-13 — DU-marca: identidad Reborn v1
+
+- Producido: `docs/brand/brandbook.md`; logos en `web/public/brand/` (lockup, símbolo, mono, on-light, app icon), `favicon.svg`, `apple-touch-icon.png`, `og.jpg`; tokens en `web/src/styles/global.css` (paleta Noche/Hueso/Brasa/Alba/Ocaso, `--font-display` Bricolage Grotesque self-hosted con fallback ajustado); Header y Footer usan el lockup; glows del hero y CTA en "amanecer"; `og:image` en Base.
+- Verificado: `npm run build` (astro check 0 errores); contrastes WCAG AA calculados para todos los pares de texto; render del logo a 16–128 px; capturas desktop y móvil.
+- No verificado: anterioridad de marca en Indecopi (P pendiente); revisión visual de Ricardo.
+- Riesgo residual: el símbolo recuerda al ícono de encendido (intencional: "reiniciar").
