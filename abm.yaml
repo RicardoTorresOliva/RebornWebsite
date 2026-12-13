@@ -29,6 +29,7 @@ okf:
     - "**/SKILL.md"
     - "**/node_modules/**"
     - "deliverables/**"
+    - "site/**"            # ADS propio, con su abm.yaml y sus validadores
   index_order: ["(raíz)", docs, commands, skills, agents, methodology, standards, stacks, integrations, templates, profiles, contract, okf, knowledge, examples]
 
 budgets:
