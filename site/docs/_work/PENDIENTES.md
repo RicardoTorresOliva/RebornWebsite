@@ -24,3 +24,5 @@ Cada ítem ya tiene su default aplicado. Responde solo si quieres cambiarlo (`ab
 | P-009 | decisión | Mercado e idioma objetivo | Español neutro, Latinoamérica + España; i18n a inglés en el futuro | Un país concreto (afecta tono, ejemplos y SEO local) | medio | abierto |
 | P-010 | aprobación | Aprobar plan publicado en planning/brief.md | Turbo: lo reversible avanza (rama de trabajo, previews); producción espera OK | — | alto | abierto |
 | P-011 | credencial | Dominio de producción | Usar URL de preview de Vercel hasta tener dominio | — | bajo | abierto |
+| P-012 | aprobación | Marca v1 (docs/brand/brandbook.md): concepto El reinicio, Brasa #FF5F2E, Bricolage Grotesque + fuente del sistema, tono de voz | Se aplica en la web de la rama; cambia solo tokens en global.css si se ajusta | Volver a lima/violeta provisional | alto | abierto |
+| P-013 | revisión | Búsqueda de anterioridad de la marca Reborn en Indecopi (clase 41) antes de registrar o imprimir | No imprimir merch ni registrar hasta verificar | — | medio | abierto |
