@@ -1,0 +1,16 @@
+---
+import { home } from '../content/site';
+---
+<section class="mx-auto max-w-6xl px-5 py-16">
+  <div class="card relative overflow-hidden px-6 py-14 text-center md:px-12 md:py-20">
+    <div aria-hidden="true" class="glow pointer-events-none absolute inset-x-0 -top-32 mx-auto h-64 max-w-xl rounded-full"></div>
+    <h2 class="t-title relative">{home.closing.title}</h2>
+    <p class="t-lead relative mx-auto mt-4 max-w-xl">{home.closing.body}</p>
+    <div class="relative mt-8 flex justify-center">
+      <a href={home.primaryCta.href} class="btn btn-primary">{home.primaryCta.label}</a>
+    </div>
+  </div>
+</section>
+<style>
+  .glow { background: radial-gradient(closest-side, rgb(139 108 255 / 0.35), transparent); filter: blur(10px); }
+</style>

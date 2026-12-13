@@ -1,0 +1,26 @@
+---
+type: Pending Queue
+title: Cola de pendientes
+description: Decisiones no bloqueantes acumuladas para el humano, cada una con su default ya aplicado.
+tags: [turbo, pendientes]
+status: draft
+generated: { by: process:abm-pending, at: 2026-12-13T15:19:58Z }
+---
+
+# Cola de pendientes
+
+Cada ítem ya tiene su default aplicado. Responde solo si quieres cambiarlo (`abm pending resolve P-00N --answer "..."`).
+
+| ID | Tipo | Contexto | Default aplicado | Alternativa | Impacto si no se responde | Estado |
+|---|---|---|---|---|---|---|
+| P-001 | decisión | Metodología: ¿Qué tan claro está el problema y la solución? | nivel 1 | otro nivel 0–2 | puede cambiar el modo de algún módulo | abierto |
+| P-002 | decisión | Metodología: ¿Qué pasa si esto falla o se hace mal? | nivel 2 | otro nivel 0–2 | puede cambiar el modo de algún módulo | abierto |
+| P-003 | decisión | Metodología: ¿Para qué vida útil se construye? | nivel 1 | otro nivel 0–2 | puede cambiar el modo de algún módulo | abierto |
+| P-004 | decisión | Metodología: ¿Cuánta gente coordina sobre este módulo? | nivel 0 | otro nivel 0–2 | puede cambiar el modo de algún módulo | abierto |
+| P-005 | decisión | Metodología: ¿Sobre qué se construye? | nivel 0 | otro nivel 0–2 | puede cambiar el modo de algún módulo | abierto |
+| P-006 | decisión | Metodología: ¿Cuánta libertad tiene el agente para decidir el cómo? | nivel 1 | otro nivel 0–2 | puede cambiar el modo de algún módulo | abierto |
+| P-007 | decisión | Stack del sitio (ceremonia mvp: se aplica el recomendado del caso landing-marketing) | Astro 7 + Tailwind 4, estático, deploy en Vercel; app en site/web | Next.js 16 si se prevé área de miembros con login a corto plazo | medio | abierto |
+| P-008 | decisión | Dónde se guardan las inscripciones del formulario Únete (datos personales) | Función serverless en Vercel que valida y guarda en una base de Airtable (connector ya conectado), sin datos en el repo | Supabase (connector expirado) o servicio de formularios gestionado | alto | abierto |
+| P-009 | decisión | Mercado e idioma objetivo | Español neutro, Latinoamérica + España; i18n a inglés en el futuro | Un país concreto (afecta tono, ejemplos y SEO local) | medio | abierto |
+| P-010 | aprobación | Aprobar plan publicado en planning/brief.md | Turbo: lo reversible avanza (rama de trabajo, previews); producción espera OK | — | alto | abierto |
+| P-011 | credencial | Dominio de producción | Usar URL de preview de Vercel hasta tener dominio | — | bajo | abierto |
