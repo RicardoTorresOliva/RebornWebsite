@@ -7,7 +7,7 @@ okf_version: "0.2"
 # (raíz)
 
 * [AGENTS.md — gobernanza de ABM v5](/AGENTS.md) - Fuente única de gobernanza de APP_Builder_MAC y de todo ADS que produce; neutral de herramienta y de modelo.
-* [Encargo del ADS](/START_PROJECT.md) - Descripción inicial del ADS que lee init-project; reemplaza los textos entre corchetes.
+* [Encargo del ADS reborn-website](/START_PROJECT.md) - Remite al encargo completo de Reborn Community en la raíz del repositorio, para que exista una sola versión.
 * [Reporte de tokens](/TOKENS.md) - Consumo de tokens y costo del ADS (construcción y operación), generado desde el ledger.
 * [Mapa metodológico — Reborn Community Website](/methodology-map.md) - Modo metodológico por módulo del ADS, con justificación, revisión y disparadores.
 

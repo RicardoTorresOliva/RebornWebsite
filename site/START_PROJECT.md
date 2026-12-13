@@ -1,41 +1,15 @@
 ---
 type: Intent
-title: Encargo del ADS
-description: Descripción inicial del ADS que lee init-project; reemplaza los textos entre corchetes.
-tags: [encargo, init-project]
+title: Encargo del ADS reborn-website
+description: Remite al encargo completo de Reborn Community en la raíz del repositorio, para que exista una sola versión.
+tags: [proyecto, encargo]
 status: draft
-generated: { by: human:tu-id, at: 2026-01-01T00:00:00Z }
+generated: { by: claude-code/web, at: 2026-12-13T15:35:00Z }
 ---
 
-# Encargo del ADS
+# Encargo
 
-Completa lo que sepas; lo demás lo pregunta `init-project` (o lo encola con un default si estás en modo turbo).
+El encargo completo de Reborn Community (propuesta de valor, público, research, mapa del sitio, stack y fases)
+vive en [`../START_PROJECT.md`](../START_PROJECT.md). Este archivo solo remite allí para no mantener dos versiones.
 
-## Qué quiero producir
-
-**Tipo de ADS:** [app web / app móvil / API / dashboard / ERP / automatización / app con IA / informe / producto de datos / híbrido]
-**Descripción:** [qué es, quién lo usa, qué problema resuelve]
-
-## Módulos o elementos clave
-
-- [módulo 1: qué hace]
-- [módulo 2: qué hace]
-- [módulo 3: qué hace]
-
-## Usuarios y roles
-
-[quién lo usa y con qué permisos]
-
-## Sistemas existentes e integraciones
-
-[sistemas corporativos, bases de datos, APIs, archivos; si hay legacy, se inventaría con `assess`]
-
-## Restricciones
-
-[presupuesto, plazos, nube o on-prem, proveedor LLM, normativa, datos personales o de salud, estilo de la casa]
-
-## Qué pasa después
-
-1. `init-project` elige perfil y ceremonia y clasifica la metodología por módulo.
-2. Te presenta 2–3 opciones de stack con trade-offs: **tú eliges**.
-3. Publica el plan (FU/DU por milestone). En modo `checkpoint` espera tu aprobación; en `turbo` avanza con lo reversible y encola la aprobación.
+Para la web, ver su §8. El plan de este ADS está en [`planning/brief.md`](planning/brief.md).
