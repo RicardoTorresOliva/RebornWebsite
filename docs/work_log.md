@@ -17,3 +17,9 @@ generated: { by: process:abm-migration, at: 2026-09-27T23:31:11Z }
 - **Verificado:** fuentes WEF Future of Jobs 2025, Gaceta UNAM, blog Next.js y precios de Vercel citadas en `sources`.
 - **No verificado:** precios de programas, metas numéricas y datos de mercado regional; marcados `[DR-n]` / `[SUPUESTO]` hasta el deep research.
 - **Riesgos residuales:** ceremonia propuesta `mvp` difiere de `abm.yaml` (`producto`); pendiente de decisión humana.
+
+## 2026-12-13 — START_PROJECT.md v0.2 (integra deep research)
+
+- **Producido:** v0.2 con mercado inicial Perú (Lima), posicionamiento "aprende IA construyendo negocios reales", 4 pilares, MYPEs como clientes de proyectos, competencia, pagos (Culqi / Mercado Pago; Stripe no disponible en Perú), Ley 29733 + D.S. 016-2024-JUS, roadmap con validación F0.
+- **Verificado:** DR-1, DR-2, DR-4, DR-6, DR-8 con fuentes del informe de research.
+- **No verificado:** DR-5 precios (encuesta), DR-7 forma jurídica (abogado/contador), reglas sobre menores de edad; DR-3 parcial.
