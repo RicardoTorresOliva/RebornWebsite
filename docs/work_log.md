@@ -23,3 +23,9 @@ generated: { by: process:abm-migration, at: 2026-09-27T23:31:11Z }
 - **Producido:** v0.2 con mercado inicial Perú (Lima), posicionamiento "aprende IA construyendo negocios reales", 4 pilares, MYPEs como clientes de proyectos, competencia, pagos (Culqi / Mercado Pago; Stripe no disponible en Perú), Ley 29733 + D.S. 016-2024-JUS, roadmap con validación F0.
 - **Verificado:** DR-1, DR-2, DR-4, DR-6, DR-8 con fuentes del informe de research.
 - **No verificado:** DR-5 precios (encuesta), DR-7 forma jurídica (abogado/contador), reglas sobre menores de edad; DR-3 parcial.
+
+## 2026-12-13 — Materiales de validación F0
+
+- **Producido:** `docs/validacion/encuesta-universitarios.md` (28 preguntas, precio por Van Westendorp, umbrales de decisión) y `docs/validacion/guia-entrevistas-mype.md` (guion de 18 preguntas, hoja de síntesis, criterio de éxito).
+- **Verificado:** OKF y enlaces con `./abm`.
+- **No verificado:** umbrales de decisión (supuestos). Publicar la encuesta requiere a Ricardo (envío a terceros).

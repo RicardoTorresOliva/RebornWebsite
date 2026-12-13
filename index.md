@@ -100,6 +100,8 @@ okf_version: "0.2"
 * [Inventario de servidores MCP](/docs/tooling/mcp-inventory.md) - Servidores MCP evaluados para el ADS, con selecciones y rechazos en una línea.
 * [Inventario de skills](/docs/tooling/skills-inventory.md) - Skills evaluadas para el ADS, con selecciones y rechazos en una línea.
 * [Solución de problemas de ABM](/docs/troubleshooting.md) - Errores típicos de ABM con su causa en una línea y los pasos exactos para resolverlos.
+* [Encuesta F0 a universitarios de Lima](/docs/validacion/encuesta-universitarios.md) - Cuestionario de validación (problema, formato, precio y canal) para 100–200 universitarios antes de lanzar Reborn.
+* [Guía F0 de entrevistas a dueños de MYPEs](/docs/validacion/guia-entrevistas-mype.md) - Guion de 10 entrevistas a micro y pequeñas empresas para validar qué tareas automatizarían con IA y cuánto pagarían.
 * [Registro de trabajo](/docs/work_log.md) - Registro cronológico por unidad: qué se produjo, qué se verificó, hallazgos y riesgos.
 
 # commands

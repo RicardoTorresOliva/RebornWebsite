@@ -458,8 +458,8 @@ Informe completo: [`docs/analysis/research-reborn.md`](docs/analysis/research-re
 ## 14. Siguientes pasos
 
 1. **Ricardo** revisa este documento y responde a las preguntas de §12 (puede ser en bloque).
-2. Lanzar la validación F0: borrador de la encuesta a universitarios y del guion de entrevistas a MYPEs.
-3. Ejecutar `init-project`: fijar el perfil `software-app`, la ceremonia y `methodology-map.md`, y llenar `implementation/task_tracker.md` con las unidades de §9.2.
+2. Lanzar la validación F0 con los materiales listos: [encuesta a universitarios](docs/validacion/encuesta-universitarios.md) y [guía de entrevistas a MYPEs](docs/validacion/guia-entrevistas-mype.md). Crear el formulario y difundirlo lo hace Ricardo, o se aprueba antes.
+3. `init-project` ya se aplicó en el ADS `site/` (perfil `software-app`, ceremonia `mvp`, `methodology-map.md` y tracker). Mantener `site/` alineado con este documento.
 4. Sesión `stack` (HITL): confirmar Next.js + Vercel y elegir los proveedores de email, comunidad y analítica.
 5. En paralelo: brief de marca (identidad, tono y textos de la home, a partir de §8.3).
 6. Arrancar M1 (FU-01 a FU-03) en una rama, con previews en Vercel. La publicación en producción y la compra del dominio esperan aprobación.
