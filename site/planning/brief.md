@@ -11,7 +11,7 @@ generated: { by: claude-code/web, at: 2026-12-13T15:30:00Z }
 
 ## Qué es Reborn Community
 
-Comunidad de jóvenes universitarios cuyas instituciones no los están formando para el mundo de la IA.
+Comunidad de jóvenes universitarios peruanos cuyas instituciones no los están formando para el mundo de la IA.
 Reborn les da **conocimientos, herramientas y red** para entrar al nuevo espacio de negocios que abre la IA.
 
 - **Idea fuerza (borrador):** "Renace para la era de la IA." La universidad te da el título; Reborn te da las herramientas para lo que viene.
@@ -40,12 +40,12 @@ Reborn les da **conocimientos, herramientas y red** para entrar al nuevo espacio
 
 Fuera de v1 (futuro): blog/recursos, área de miembros, calendario dinámico, inglés.
 
-## Stack (ceremonia mvp, recomendado de `stacks/cases/landing-marketing.md`)
+## Stack (elegido por Ricardo, 2026-12-13)
 
-- **Frontend:** Astro 7 + Tailwind 4, sitio estático, en `site/web/`.
-- **Formularios:** función serverless en la misma plataforma de despliegue; almacenamiento pendiente (P-008).
-- **Hosting:** Vercel (preview por rama; producción solo con OK humano).
-- Confirmar stack: pendiente P-007.
+- **Frontend:** Next.js 16 (App Router) + TypeScript + Tailwind 4, en `site/web/`. Páginas estáticas hoy; deja camino a login (v2) y pagos con Culqi o Mercado Pago (v3), según `../START_PROJECT.md` §8.
+- **Formularios:** route handler o servicio externo; almacenamiento pendiente (P-008).
+- **Hosting:** Vercel (preview por PR; producción solo con OK humano).
+- **Marca:** v1 del hilo de marca (`docs/brand/brandbook.md`); diseño guiado por `vendor/kowalski-skills/`.
 
 ## Plan por frentes
 
@@ -62,4 +62,4 @@ Fuera de v1 (futuro): blog/recursos, área de miembros, calendario dinámico, in
 
 ## Supuestos (cola de pendientes)
 
-P-007 stack · P-008 almacenamiento de inscripciones · P-009 idioma y mercado · P-010 aprobación del plan · P-011 dominio.
+P-007 stack (resuelto: Next.js) · P-008 almacenamiento de inscripciones · P-009 mercado (resuelto: Perú) · P-010 aprobación del plan · P-011 dominio.

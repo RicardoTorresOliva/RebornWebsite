@@ -22,3 +22,9 @@ generated: { by: claude-code/web, at: 2026-12-13T15:45:00Z }
 - Verificado: `npm run build` (astro check 0 errores); contrastes WCAG AA calculados para todos los pares de texto; render del logo a 16–128 px; capturas desktop y móvil.
 - No verificado: anterioridad de marca en Indecopi (P pendiente); revisión visual de Ricardo.
 - Riesgo residual: el símbolo recuerda al ícono de encendido (intencional: "reiniciar").
+
+## 2026-12-13 — FU-02 migrada a Next.js 16
+
+- **Producido:** Ricardo eligió Next.js. Se integró la marca v1 (PR 3) y se migró `web/` de Astro a Next.js 16 App Router con el mismo diseño, contenido y estados del formulario. Metadata, sitemap y robots nativos; cabeceras de seguridad básicas en `next.config.ts`.
+- **Verificado:** `next build` OK (9 rutas estáticas), TypeScript sin errores, capturas desktop y móvil, validación en línea y estado "abren pronto" del formulario, consola sin errores.
+- **Riesgos residuales:** los de la entrada anterior (P-008, legal, correo real).

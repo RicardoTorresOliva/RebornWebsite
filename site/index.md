@@ -14,6 +14,7 @@ okf_version: "0.2"
 # docs
 
 * [Cola de pendientes](/docs/_work/PENDIENTES.md) - Decisiones no bloqueantes acumuladas para el humano, cada una con su default ya aplicado.
+* [Brandbook de Reborn Community v1](/docs/brand/brandbook.md) - Concepto, logo, paleta, tipografía, tono de voz y reglas de uso de la marca Reborn; fuente de los tokens de la web.
 * [Matriz de compatibilidad multi-herramienta](/docs/compat-matrix.md) - Cómo consume cada herramienta de IA las instrucciones, reglas, comandos, skills, subagentes, hooks, MCP, ignore, turbo y telemetría.
 * [Registro de decisiones](/docs/decision_log.md) - Decisiones significativas del ADS durante la planificación y la ejecución.
 * [Glosario de ABM](/docs/glossary.md) - Definiciones canónicas de ABM; ningún otro archivo redefine estos términos.

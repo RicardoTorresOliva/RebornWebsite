@@ -1,13 +1,14 @@
 # Reborn Community — sitio web
 
-Astro 7 + Tailwind 4, estático. Parte del ADS `reborn-website` (ver `../AGENTS.md` y `../planning/brief.md`).
+Next.js 16 (App Router) + TypeScript + Tailwind 4. Parte del ADS `reborn-website` (ver `../AGENTS.md` y `../planning/brief.md`).
 
 ```bash
 npm install
-npm run dev      # http://localhost:4321
-npm run build    # astro check + build a dist/
+npm run dev      # http://localhost:3000
+npm run build
 ```
 
 - Texto del sitio: `src/content/site.ts` (un solo lugar).
-- Tokens de diseño: `src/styles/global.css` (`@theme`). Guía de diseño: `../vendor/kowalski-skills/`.
-- Variables: ver `.env.example` (`SITE_URL`, `PUBLIC_FORMS_ENDPOINT`).
+- Tokens de marca: `src/styles/global.css` (`@theme`). Marca: `../docs/brand/brandbook.md`. Guía de diseño: `../vendor/kowalski-skills/`.
+- Variables: `.env.example` (`NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_FORMS_ENDPOINT`).
+- Vercel: Root Directory `site/web`, framework Next.js.

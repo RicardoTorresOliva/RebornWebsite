@@ -12,7 +12,7 @@ generated: { by: claude-code/web, at: 2026-12-13T15:45:00Z }
 | ID | Tipo | Unidad | Milestone | Estado |
 |----|------|------|-----------|--------|
 | FU-01 | FU | Esqueleto ADS | M1 Base | hecho |
-| FU-02 | FU | Base técnica Astro | M1 Base | hecho |
+| FU-02 | FU | Base técnica Next.js 16 | M1 Base | hecho |
 | FU-03 | FU | Marca definitiva | M1 Base | pendiente (hilo de marca) |
 | DU-01 | DU | Inicio | M2 Páginas | hecho (contenido v1 desde el research) |
 | DU-02 | DU | Programa | M2 Páginas | hecho (v1) |

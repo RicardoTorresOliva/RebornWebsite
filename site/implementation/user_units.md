@@ -12,7 +12,7 @@ generated: { by: claude-code/web, at: 2026-12-13T15:45:00Z }
 | ID | Tipo | Unidad | Criterio de aceptación | Modo |
 |---|---|---|---|---|
 | FU-01 | FU | Esqueleto ADS con ABM (`site/`) | `abm new-ads` ejecutado, plan y metodología publicados | — |
-| FU-02 | FU | Base técnica Astro + Tailwind en `site/web/` | Build sin errores; layout, SEO base, sitemap, robots, tokens de diseño en un solo archivo | IDD |
+| FU-02 | FU | Base técnica Next.js 16 + Tailwind en `site/web/` | Build sin errores; layout, SEO base, sitemap, robots, tokens de diseño en un solo archivo | IDD |
 | FU-03 | FU | Sistema de diseño (marca definitiva) | Tokens de color/tipo/logo de marca sustituyen los provisionales en `src/styles/global.css` | IDD |
 | DU-01 | DU | Inicio | El visitante entiende qué es Reborn, ve datos con fuente y llega a Únete en 1 clic | IDD |
 | DU-02 | DU | Programa | Etapas, contenidos y formatos visibles; CTA a Únete | IDD |
