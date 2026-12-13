@@ -63,6 +63,7 @@ sources:
 # Start Project — Reborn Community
 
 > **Estado:** borrador **v0.2** para revisión de Ricardo. Integra el deep research del proyecto [^research-reborn]. Sustituye la plantilla de encargo de ABM; `init-project` lo usa como entrada.
+> **Ubicación:** este es el encargo maestro del proyecto. El código del ADS (la web) vive en `site/`, y su `site/START_PROJECT.md` apunta a este documento para no duplicarlo.
 > **Convenciones:** `[DR-n]` = respuesta del deep research, con su estado de verificación (tabla en §13). `[SUPUESTO]` = default elegido en modo turbo, reversible y pendiente de confirmar. `no-verificado` = dato sin fuente oficial comprobada.
 
 ---
