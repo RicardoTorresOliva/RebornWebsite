@@ -13,7 +13,7 @@ okf_version: "0.2"
 * [Quickstart de ABM v5](/QUICKSTART.md) - Procedimiento corto para preparar ABM una vez y producir un ADS nuevo.
 * [APP_Builder_MAC (ABM) v5](/README.md) - Fábrica agent-native de Activos Digitales SLG (ADS), neutral de herramienta y de modelo; punto de entrada del repo.
 * [Política de seguridad de ABM](/SECURITY.md) - Cómo reportar vulnerabilidades y qué controles de seguridad aplica ABM por defecto.
-* [Encargo del ADS](/START_PROJECT.md) - Descripción inicial del ADS que lee init-project; reemplaza los textos entre corchetes.
+* [Encargo del ADS: Reborn Community (web y proyecto)](/START_PROJECT.md) - Documento de arranque de Reborn Community — visión, público, oferta, negocio, métricas, web, roadmap y riesgos; lo lee init-project.
 * [Reporte de tokens](/TOKENS.md) - Consumo de tokens y costo del ADS (construcción y operación), generado desde el ledger.
 
 # docs
@@ -42,6 +42,7 @@ okf_version: "0.2"
 * [Investigación agéntica — Hermes, Jev, protocolos y telemetría](/docs/analysis/03-investigacion-agentica.md) - Hechos verificados para diseñar la superficie agéntica, la capa System One y el espacio de tokens de ABM y sus ADS.
 * [Plan de repotenciación ABM v5](/docs/analysis/04-plan.md) - Arquitectura objetivo, plan de migración y roadmap de WU con criterios de aceptación y verificación.
 * [Informe final de la repotenciación de ABM v5](/docs/analysis/05-informe-final.md) - Qué cambió y por qué, métricas antes/después, verificación, criterios de aceptación, pendientes y próximos pasos.
+* [Reborn Community: formación en IA para universitarios (Perú y Latinoamérica)](/docs/analysis/research-reborn.md) - Deep research sobre brecha de formación en IA, demanda laboral, referentes y posicionamiento para Reborn Community.
 * [Verificación de adaptadores contra la documentación oficial](/docs/analysis/verificacion/adaptadores.md) - Contraste de cada salida de abm sync con la documentación oficial vigente de su herramienta.
 * [Recorridos de los 6 encargos simulados](/docs/analysis/verificacion/recorridos.md) - Recorrido de punta a punta, como vibe coder, de seis encargos con la documentación y el CLI de ABM v5; huecos encontrados.
 * [Revisión adversarial independiente de ABM v5](/docs/analysis/verificacion/revision-adversarial.md) - Hallazgos de un revisor independiente sobre el diff completo de la repotenciación, con evidencia y severidad.
@@ -99,6 +100,8 @@ okf_version: "0.2"
 * [Inventario de servidores MCP](/docs/tooling/mcp-inventory.md) - Servidores MCP evaluados para el ADS, con selecciones y rechazos en una línea.
 * [Inventario de skills](/docs/tooling/skills-inventory.md) - Skills evaluadas para el ADS, con selecciones y rechazos en una línea.
 * [Solución de problemas de ABM](/docs/troubleshooting.md) - Errores típicos de ABM con su causa en una línea y los pasos exactos para resolverlos.
+* [Encuesta F0 a universitarios de Lima](/docs/validacion/encuesta-universitarios.md) - Cuestionario de validación (problema, formato, precio y canal) para 100–200 universitarios antes de lanzar Reborn.
+* [Guía F0 de entrevistas a dueños de MYPEs](/docs/validacion/guia-entrevistas-mype.md) - Guion de 10 entrevistas a micro y pequeñas empresas para validar qué tareas automatizarían con IA y cuánto pagarían.
 * [Registro de trabajo](/docs/work_log.md) - Registro cronológico por unidad: qué se produjo, qué se verificó, hallazgos y riesgos.
 
 # commands
